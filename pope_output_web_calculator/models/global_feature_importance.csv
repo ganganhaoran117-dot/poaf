@@ -1,0 +1,11 @@
+Feature,Mean_abs_SHAP
+GFR,0.07976726187321272
+cpb_time_min,0.06915149087638671
+valve_replacement,0.04181718823021053
+surgical_atrial_fibrillation_ablation,0.040207919919546586
+aortic_cross_clamp_time_min,0.02746494466284395
+intraoperative_allogeneic_transfusion,0.020474019892375826
+left_atrial_diameter,0.01726705079413157
+tricuspid_valvuloplasty,0.016918007277338085
+urea,0.016351090455857257
+atrial_fibrillation_or_flutter,0.014432784712627034
